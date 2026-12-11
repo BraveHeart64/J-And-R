@@ -1,0 +1,12 @@
+AmoreIDEInternal 1.0.67 build log
+Project: /home/ryan/AmoreProjects/ToyingTwo
+Exit code: 0
+
+BUILD SUCCEEDED (exit 0)
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/ryan/AmoreProjects/ToyingTwo/build
+Consolidate compiler generated dependencies of target ToyingTwo
+[ 50%] Building C object CMakeFiles/ToyingTwo.dir/src/main.c.o
+[100%] Linking C executable ToyingTwo
+[100%] Built target ToyingTwo
