@@ -1,7 +1,0 @@
-[
-{
-  "directory": "/home/ryan/AmoreProjects/ToyingTwo/build",
-  "command": "/usr/bin/cc  -I/home/ryan/AmoreProjects/ToyingTwo -I/home/ryan/AmoreProjects/ToyingTwo/include -I/home/ryan/AmoreProjects/ToyingTwo/src -isystem /usr/include/harfbuzz -isystem /usr/include/glib-2.0 -isystem /usr/lib/x86_64-linux-gnu/glib-2.0/include -isystem /usr/include/freetype2 -isystem /usr/include/libpng16 -Wall -Wextra -Wpedantic -std=c17 -o CMakeFiles/ToyingTwo.dir/src/main.c.o -c /home/ryan/AmoreProjects/ToyingTwo/src/main.c",
-  "file": "/home/ryan/AmoreProjects/ToyingTwo/src/main.c"
-}
-]
